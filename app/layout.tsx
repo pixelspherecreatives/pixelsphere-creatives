@@ -32,6 +32,10 @@ const roboto = Roboto({
 export const metadata: Metadata = {
   title: 'Pixelsphere Creatives',
   description: 'Empowering Businesses Through Tailored Technology Solutions',
+  // This deployment only hosts concept demos now. The live site is
+  // https://pixelspherecreatives.com, so keep these pages out of Google
+  // to stop them competing with the real homepage and pages.
+  robots: { index: false, follow: true },
   verification: {
     google: 'N3cywgyUeVXVS4GrT6xyLpf7IejjJMEdoqL3z1ez-zo',
   },
